@@ -6,19 +6,18 @@ Aplicação front-end construída em Angular para gerenciamento de registros, co
 
 Angular (standalone components)
 TypeScript
-PrimeNG — biblioteca de componentes de UI
-Tailwind CSS — estilização utilitária
+Angular Material — biblioteca oficial de componentes de UI baseada em Material Design
 RxJS — programação reativa
-HttpClient — consumo da API
+HttpClient — consumo da API REST
 
 ⚙️ Funcionalidades
 
-Listagem de registros com paginação
+Listagem de registros com mat-table e paginação (mat-paginator)
 Cadastro de novos itens via formulário reativo
 Edição de registros existentes
-Exclusão com confirmação
-Validação de campos no formulário
-Feedback visual de sucesso/erro com toasts
+Exclusão com diálogo de confirmação (MatDialog)
+Validação de campos no formulário com mat-form-field e mat-error
+Feedback visual de sucesso/erro com MatSnackBar
 
 🛠️ Como Executar
 bash# Clonar o repositório
@@ -40,4 +39,5 @@ Arquitetura de componentes standalone
 Injeção de dependências com inject()
 Signals para gerenciamento de estado reativo
 Sintaxe de controle de fluxo (@if, @for)
+Integração e customização de temas do Angular Material
 Boas práticas de organização de pastas e serviços
