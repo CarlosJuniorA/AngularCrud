@@ -1,59 +1,43 @@
-# CrudAngularMaterial
+CRUD em Angular
+Projeto desenvolvido durante estudos de Angular, com o objetivo de praticar a construção de uma aplicação completa com as quatro operações básicas: Create, Read, Update e Delete.
+📌 Sobre o Projeto
+Aplicação front-end construída em Angular para gerenciamento de registros, consumindo uma API REST. O projeto explora conceitos fundamentais do framework, como componentes, serviços, roteamento, formulários reativos e comunicação HTTP.
+🚀 Tecnologias Utilizadas
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.0.2.
+Angular (standalone components)
+TypeScript
+PrimeNG — biblioteca de componentes de UI
+Tailwind CSS — estilização utilitária
+RxJS — programação reativa
+HttpClient — consumo da API
 
-## Development server
+⚙️ Funcionalidades
 
-To start a local development server, run:
+Listagem de registros com paginação
+Cadastro de novos itens via formulário reativo
+Edição de registros existentes
+Exclusão com confirmação
+Validação de campos no formulário
+Feedback visual de sucesso/erro com toasts
 
-```bash
+🛠️ Como Executar
+bash# Clonar o repositório
+git clone https://github.com/seu-usuario/seu-repositorio.git
+
+# Entrar na pasta
+cd seu-repositorio
+
+# Instalar dependências
+npm install
+
+# Rodar a aplicação
 ng serve
-```
+Acesse http://localhost:4200 no navegador.
+📚 Aprendizados
+Durante o desenvolvimento foram aplicados conceitos de:
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
-
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Arquitetura de componentes standalone
+Injeção de dependências com inject()
+Signals para gerenciamento de estado reativo
+Sintaxe de controle de fluxo (@if, @for)
+Boas práticas de organização de pastas e serviços
